@@ -1,0 +1,43 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Site.master.cs" Inherits="Site" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <link href="App_Themes/Css/PageDesign.css" rel="stylesheet" />
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+            height: 1997px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div  class="body">
+        <div class="header"> 
+            <asp:Image ID="Image1" runat="server" Height="94px" ImageUrl="~/Images/LOGO.jpg" style="text-align: center" Width="990px" BorderStyle="Solid" BorderWidth="1px" />
+        </div>
+        <div class="Middle-Contents">
+            <table class="auto-style1">
+                <tr>
+                    <td>
+                        <div class="Main-Content" style="background-color: #c0dcfe">
+                            <asp:ContentPlaceHolder id="ContentPH_MainContent" runat="server"></asp:ContentPlaceHolder>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="Right-menu" dir="rtl" style="text-align: right ; background-color: #071585;">
+                             <asp:ContentPlaceHolder id="ContentPH_RightMenu" runat="server"></asp:ContentPlaceHolder>
+                        </div>
+                    </td>
+                </tr>
+                </table>
+        </div>
+         <div class="footer" style="background-color: #CC3300; color: #000000; font-family: 'B Nazanin'; font-size: large;">کلیه حقوق مادی و معنوی این وب سایت متعلق به سازمان تعاون روستایی ایران می باشد </div>
+    
+        <%--<div class="sub-footer" style="color: #000000">طراحی و پیاده سازی توسط شرکت داده کاوی رائیکا سیستم پارسه می باشد </div>--%>
+    </form>
+</body>
+</html>
